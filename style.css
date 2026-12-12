@@ -294,6 +294,102 @@ footer hr {
     font-size: 13px;
 }
 
+/* WATCH TECHNOLOGY PAGE */
+.technology-hero {
+    min-height: 72vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.2)),
+        url('image4.jpeg') center/cover no-repeat;
+}
+
+.technology-hero-content {
+    max-width: 650px;
+    padding: 130px 0 70px;
+}
+
+.technology-hero h1 {
+    font-size: 58px;
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.technology-hero p:not(.subtitle) {
+    max-width: 540px;
+    color: #e2e2e2;
+    line-height: 1.8;
+}
+
+.movement-story {
+    background: #f7f6f3;
+}
+
+.movement-intro {
+    max-width: 720px;
+    margin: 0 auto 55px;
+}
+
+.movement-step {
+    height: 100%;
+    padding: 30px 26px;
+    border-top: 2px solid #c49a48;
+    background: white;
+}
+
+.movement-step span {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #b38b3e;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.movement-step h3 {
+    font-size: 23px;
+}
+
+.movement-step p,
+.movement-detail p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.movement-types {
+    background: #fff;
+}
+
+.movement-detail {
+    height: 100%;
+    padding: 28px 0;
+    border-bottom: 1px solid #dedbd4;
+}
+
+.movement-detail i {
+    margin-bottom: 18px;
+    color: #c49a48;
+    font-size: 28px;
+}
+
+.movement-detail h3 {
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+.technology-cta {
+    padding: 65px 0;
+    background: #111;
+    color: white;
+}
+
+.technology-cta p {
+    margin: 12px 0 0;
+    color: #ccc;
+}
+
 /* RESPONSIVE DESIGN */
 @media (max-width: 991px) {
     .navbar-nav {
@@ -307,6 +403,10 @@ footer hr {
     .hero h1 {
         font-size: 50px;
     }
+
+    .technology-hero h1 {
+        font-size: 48px;
+    }
 }
 
 @media (max-width: 576px) {
@@ -317,6 +417,20 @@ footer hr {
 
     .hero h1 {
         font-size: 38px;
+    }
+
+    .technology-hero {
+        min-height: 80vh;
+        text-align: center;
+        background-position: 58% center;
+    }
+
+    .technology-hero h1 {
+        font-size: 38px;
+    }
+
+    .technology-hero-content {
+        padding: 110px 10px 50px;
     }
 
     .hero-content {
